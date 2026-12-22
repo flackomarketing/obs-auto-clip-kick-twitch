@@ -42,6 +42,7 @@ Whenever you are watching any **Kick VOD** (`kick.com/*/videos/*`), **Twitch VOD
 
 - **Inspect 61 unedited vertical clips from one 5.9h IRL stream (~7 min render):** https://clipme.com/clips/ishowspeed-japan-irl
 - **Watch the 3:31 live head-to-head stress test (`2027`):** https://youtu.be/6TZnPFRYMIQ
+- **Interactive `2027` Stream Clip Cost Calculator:** https://clipme-cost-calculator-2027.vercel.app/
 - **Open Benchmarks Repo (`2027`):** https://github.com/flackomarketing/ai-stream-clipping-benchmarks-2026
 - **40% Recurring Whop Affiliate Program:** https://whop.com/clipme-ef57/
 
